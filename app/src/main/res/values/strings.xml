@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Pet Care Reminder</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_pets">Pets</string>
+    <string name="nav_reminders">Reminders</string>
+
+    <!-- Pet Management -->
+    <string name="add_pet">Add Pet</string>
+    <string name="edit_pet">Edit Pet</string>
+    <string name="pet_name">Pet Name</string>
+    <string name="pet_type">Pet Type</string>
+    <string name="pet_breed">Breed</string>
+    <string name="pet_age">Age (years)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <!-- Pet Types -->
+    <string name="type_dog">Dog</string>
+    <string name="type_cat">Cat</string>
+    <string name="type_bird">Bird</string>
+    <string name="type_rabbit">Rabbit</string>
+    <string name="type_other">Other</string>
+
+    <!-- Vaccination -->
+    <string name="vaccinations">Vaccinations</string>
+    <string name="add_vaccination">Add Vaccination</string>
+    <string name="vaccine_name">Vaccine Name</string>
+    <string name="vaccination_date">Vaccination Date</string>
+    <string name="next_due_date">Next Due Date</string>
+    <string name="notes">Notes</string>
+
+    <!-- Feeding -->
+    <string name="feeding">Feeding</string>
+    <string name="add_feeding">Add Feeding Schedule</string>
+    <string name="feeding_time">Feeding Time</string>
+    <string name="food_type">Food Type</string>
+    <string name="quantity">Quantity</string>
+
+    <!-- Walking -->
+    <string name="walking">Walking</string>
+    <string name="add_walking">Add Walking Schedule</string>
+    <string name="walking_time">Walking Time</string>
+    <string name="duration">Duration (minutes)</string>
+    <string name="select_days">Select Days</string>
+
+    <!-- Days of week -->
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+
+    <!-- Messages -->
+    <string name="no_pets">No pets added yet</string>
+    <string name="add_first_pet">Add your first pet to get started</string>
+    <string name="delete_pet_confirm">Are you sure you want to delete this pet?</string>
+    <string name="pet_deleted">Pet deleted successfully</string>
+    <string name="pet_added">Pet added successfully</string>
+    <string name="pet_updated">Pet updated successfully</string>
+    <string name="fill_all_fields">Please fill all required fields</string>
+
+    <!-- Home Screen -->
+    <string name="todays_tasks">Today\'s Tasks</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="my_pets">My Pets</string>
+
+    <!-- Misc -->
+    <string name="select_photo">Select Photo</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="remove_photo">Remove Photo</string>
+</resources>
